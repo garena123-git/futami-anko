@@ -1,14 +1,17 @@
 {
   "timezone": "Asia/Tokyo",
-  "status": "validation",
+  "status": "active",
   "target_cadence": "1 image per day",
-  "preferred_post_time": "20:00",
+  "preferred_post_time": "06:30",
   "generation_limit_per_run": 1,
   "publish_automatically": false,
   "requires_quality_review": true,
   "notes": [
-    "Schedule is a planning target only; no scheduled automation is active yet.",
+    "Daily production is scheduled for 06:30 JST.",
+    "Generate Standard Anko by default. Chibi and Reaper cosplay are separate variants and must not be used in the daily default rotation.",
+    "Save accepted generated files to the gallery with review_status pending_user_review; do not post to X automatically.",
+    "Use the repository WebP upload workflow and verify Git Blob SHA after upload.",
     "Do not publish or commit an image unless generation and quality review succeed.",
-    "Increase to two images per day only after identity consistency and storage workflow are validated."
+    "Reconsider two images per day only after daily identity consistency and storage are reliable."
   ]
 }
