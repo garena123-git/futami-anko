@@ -1,11 +1,12 @@
-# Futami Anko — Visual Brand Repository
+# Futami Anko — Visual Reference & Generation Manual
 
-二見杏胡（Futami Anko）のビジュアル設定、画像生成ルール、投稿方針、参照画像、制作履歴を管理するリポジトリです。
+二見杏胡（Futami Anko）のキャラクター設定、ビジュアルガイド、生成ルール、投稿方針、承認済み参照画像を管理するリポジトリです。
 
-## 方針
+## 運用方針
 - Xでは会話型キャラクター運用ではなく、画像作品の継続投稿を中心とする。
 - キャラクターの同一性とブランド記号を守りながら、衣装・髪型・場面・構図を実験する。
-- 生成画像は採用判定後に `gallery/` へ登録し、制作情報を履歴に残す。
+- **生成した新作画像はChatGPTのスケジュール実行スレッド内に表示する。新作画像をGitへアップロード・保管しない。**
+- Gitにはキャラクター設定、生成マニュアル、承認済み参照画像を残す。
 - 旧コンセプト「目が合っちゃった」は現行の投稿コンセプトとして使用しない。
 
 ## 正本
@@ -17,20 +18,18 @@
 - [REFERENCE_INDEX](assets/reference/REFERENCE_INDEX.md)
 - [Reference manifest](assets/reference/reference_manifest.json)
 
-## Image upload
-Binary WebP assets use the verified Git Data API + chunked Files Library transfer procedure:
+## 参照画像の分類
+- `assets/reference/standard/`: 通常杏胡ちゃん（6枚）
+- `assets/reference/chibi/`: デフォルメ杏胡ちゃん（3枚）
+- `assets/reference/special-costume/`: 死神コスプレ（1枚）
+- 参照画像の番号・用途・SHAはReference Index/manifestを参照。通常生成にデフォルメ・死神衣装の参照を混ぜない。
+
+## Image upload manual
+Git上の参照画像を追加・更新する場合のみ、次の検証済み手順を使用します。
 - [IMAGE_UPLOAD_WORKFLOW](docs/IMAGE_UPLOAD_WORKFLOW.md)
 - [stage-webp-upload.mjs](scripts/stage-webp-upload.mjs)
 
-## Directory
-- `specs/`: character, visual, brand, and generation rules
-- `assets/reference/standard/`: standard Anko references
-- `assets/reference/chibi/`: chibi Anko references
-- `assets/reference/special-costume/`: special costume references
-- `prompts/`: reusable prompts
-- `gallery/`: accepted generated images
-- `history/`: generation log and change history
-- `schedule/`: production schedule settings
+日々の生成物はGitへ登録しません。
 
-## Operation status
-Initial references and upload procedure are registered. Scheduled image generation remains in validation until a repeatable generation and storage run is confirmed.
+## 運用設定
+[schedule/production_plan.json](schedule/production_plan.json) — 06:30 JST、1日1枚、Standard Ankoが既定。出力先はChatGPTスレッドです。
