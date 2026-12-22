@@ -2,5 +2,66 @@
   "schema_version": 1,
   "retention_days": 14,
   "purpose": "Lightweight pose and composition metadata only; never store generated image binaries or full prompts.",
-  "records": []
+  "records": [
+    {
+      "date": "2026-12-23",
+      "variant": "standard",
+      "aspect_ratio": "9:16",
+      "scene": "Rainy neon rooftop balcony at twilight; maple leaves and reflective city skyline",
+      "camera_distance": "medium three-quarter",
+      "camera_angle": "slightly low side angle",
+      "subject_placement": "left foreground with open skyline to the right",
+      "body_orientation": "seated or leaning sideways toward railing",
+      "pose_action": "one hand resting on wet railing, looking upward into the distance",
+      "expression_gaze": "wistful side gaze",
+      "outfit_summary": "black oversized gothic streetwear with magenta accents",
+      "distinctive_props": "glass railing, rain reflections, maple leaves",
+      "silhouette_notes": "long twin ponytails and oversized sleeves; city occupies right half"
+    },
+    {
+      "date": "2026-12-23",
+      "variant": "standard",
+      "aspect_ratio": "9:16",
+      "scene": "Warm autumn café window seat",
+      "camera_distance": "medium close-up",
+      "camera_angle": "eye-level three-quarter",
+      "subject_placement": "center-left with table and drink at lower right",
+      "body_orientation": "seated, leaning toward table",
+      "pose_action": "holding a pastry near her mouth",
+      "expression_gaze": "playful sidelong gaze",
+      "outfit_summary": "cream oversized knit with black ribbon details and dark skirt",
+      "distinctive_props": "bunny takeaway cup, pastry, autumn window",
+      "silhouette_notes": "ponytail silhouette and large knit sleeves"
+    },
+    {
+      "date": "2026-12-23",
+      "variant": "standard",
+      "aspect_ratio": "9:16",
+      "scene": "Warm autumn café interior",
+      "camera_distance": "medium close-up",
+      "camera_angle": "eye-level frontal three-quarter",
+      "subject_placement": "center with mug in foreground",
+      "body_orientation": "seated and slightly hunched forward",
+      "pose_action": "holding a mug with both hands near face",
+      "expression_gaze": "soft relaxed gaze toward camera",
+      "outfit_summary": "ivory off-shoulder knit with black ribbon accents",
+      "distinctive_props": "dark bunny mug, cake, warm window light",
+      "silhouette_notes": "large sweater sleeves frame face and mug"
+    },
+    {
+      "date": "2026-12-23",
+      "variant": "standard",
+      "aspect_ratio": "9:16",
+      "scene": "Autumn café window table",
+      "camera_distance": "medium shot",
+      "camera_angle": "slightly elevated three-quarter",
+      "subject_placement": "left half with table foreground on right",
+      "body_orientation": "seated side-on",
+      "pose_action": "chin resting on one hand while holding phone in the other",
+      "expression_gaze": "quiet focused gaze toward phone",
+      "outfit_summary": "black oversized sweater with magenta cross pattern",
+      "distinctive_props": "phone, bunny mug, strawberry cake, candle",
+      "silhouette_notes": "high ponytail, bent elbow and phone create diagonal"
+    }
+  ]
 }
