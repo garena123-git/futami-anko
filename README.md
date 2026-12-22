@@ -6,7 +6,7 @@
 - Xでは会話型キャラクター運用ではなく、画像作品の継続投稿を中心とする。
 - キャラクターの同一性とブランド記号を守りながら、衣装・髪型・場面・構図を実験する。
 - **生成した新作画像はChatGPTのスケジュール実行スレッド内に表示する。新作画像をGitへアップロード・保管しない。**
-- Gitにはキャラクター設定、生成マニュアル、承認済み参照画像を残す。
+- Gitにはキャラクター設定、生成マニュアル、承認済み参照画像と、直近14日分の構図・ポーズメタデータを残す。
 - 旧コンセプト「目が合っちゃった」は現行の投稿コンセプトとして使用しない。
 
 ## 正本
@@ -18,6 +18,7 @@
 - [CONTENT_STRATEGY](specs/CONTENT_STRATEGY.md)
 - [REFERENCE_INDEX](assets/reference/REFERENCE_INDEX.md)
 - [Reference manifest](assets/reference/reference_manifest.json)
+- [Composition history](schedule/composition_history.json) — 直近14日分の構図・ポーズメタデータ
 
 ## 参照画像の分類
 - `assets/reference/standard/`: 通常杏胡ちゃん（6枚）
