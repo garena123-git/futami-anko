@@ -94,3 +94,8 @@ Only after all committed images and metadata pass read-back verification, remove
 - The original source files were already WebP and were not re-encoded.
 
 The byte-level Git Blob SHA is the authoritative comparison for confirming that GitHub stored the same decoded binary bytes as the staged source. The SHA-256 values are also retained in the reference manifest for independent audit and future transfer checks.
+
+
+## Scope clarification for daily generation
+
+This Git upload workflow is for **approved reference assets and manual maintenance only**. The daily ChatGPT Anko generation task must display its generated image directly in its ChatGPT thread and must not upload generated outputs, create gallery entries, or keep generation logs in this repository. The ten approved references remain versioned under `assets/reference/`.
