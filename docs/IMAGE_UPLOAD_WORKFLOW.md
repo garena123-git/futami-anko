@@ -80,3 +80,17 @@ Only after all committed images and metadata pass read-back verification, remove
 - Chibi Anko: 04, 05, 06; chibi proportions only.
 - Reaper cosplay Anko: 08; special costume only.
 - Never mix these classes in a generation prompt unless a deliberate hybrid is explicitly requested.
+
+
+## Verified run in this repository (2026-12-22)
+
+- Repository: `garena123-git/futami-anko`
+- Reference batch: 10 source WebP images (6 Standard Anko, 3 Chibi Anko, 1 Reaper cosplay).
+- Transfer: 142 numbered Base64 chunks plus 10 manifests, using 12,000-character chunks through a temporary Files Library folder.
+- Integrity before Git write: chunk count, each chunk character length, total Base64 length, Base64 alphabet/padding, and reconstructed Git Blob SHA compared with the source staging manifest. All ten Git Blob SHA values matched.
+- Repository commit: `d0a17fa5e85a4c016a93d049a0abb848ea8d4c1a`.
+- Post-commit verification: all ten image paths were fetched from `main`; every returned Git Blob SHA matched the expected SHA in `assets/reference/reference_manifest.json`.
+- Temporary transfer folder `/FutamiAnkoUpload/2026-12-22` was deleted after verification.
+- The original source files were already WebP and were not re-encoded.
+
+The byte-level Git Blob SHA is the authoritative comparison for confirming that GitHub stored the same decoded binary bytes as the staged source. The SHA-256 values are also retained in the reference manifest for independent audit and future transfer checks.
