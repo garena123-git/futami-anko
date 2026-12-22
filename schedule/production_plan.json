@@ -1,0 +1,14 @@
+{
+  "timezone": "Asia/Tokyo",
+  "status": "validation",
+  "target_cadence": "1 image per day",
+  "preferred_post_time": "20:00",
+  "generation_limit_per_run": 1,
+  "publish_automatically": false,
+  "requires_quality_review": true,
+  "notes": [
+    "Schedule is a planning target only; no scheduled automation is active yet.",
+    "Do not publish or commit an image unless generation and quality review succeed.",
+    "Increase to two images per day only after identity consistency and storage workflow are validated."
+  ]
+}
