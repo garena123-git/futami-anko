@@ -1,32 +1,37 @@
 # Reference Image Index
 
-Source: ten images attached by the user on 2026-12-22. They are already WebP-encoded in the conversation attachment layer. The numbering below preserves the order presented by the user.
+Source: ten recent images supplied by the user on 2026-12-22. All ten originals were already WebP; they were committed without re-encoding. The numbering follows the exact order in which the images were presented.
 
-## Standard Anko
-| Ref | Source file | Suggested destination | Notes |
+## Standard Anko — default generation references
+Use these six images for normal Anko prompts.
+
+| No. | Asset | Original source | Notes |
 |---|---|---|---|
-| ANKO-STD-01 | 1000020636.webp | standard/anko-std-01.webp | Dark hair, pink eyes, beanie, close portrait |
-| ANKO-STD-02 | 1000020582.webp | standard/anko-std-02.webp | Winter streetwear, full-body / three-quarter |
-| ANKO-STD-03 | 1000020528.webp | standard/anko-std-03.webp | Black cap, seated casual look |
-| ANKO-STD-04 | 1000020062.webp | standard/anko-std-04.webp | Bright casual room scene |
-| ANKO-STD-05 | 1000019982.webp | standard/anko-std-05.webp | Heart-hand pose, dark streetwear |
-| ANKO-STD-06 | 1000019759.webp | standard/anko-std-06.webp | Oversized knitwear portrait |
+| 01 | [anko-standard-01-close-beanie.webp](standard/anko-standard-01-close-beanie.webp) | 1000020636.webp | Dark hair, pink eyes, beanie, close portrait |
+| 02 | [anko-standard-02-winter-streetwear.webp](standard/anko-standard-02-winter-streetwear.webp) | 1000020582.webp | Winter streetwear, three-quarter / full-body |
+| 03 | [anko-standard-03-black-cap-casual.webp](standard/anko-standard-03-black-cap-casual.webp) | 1000020528.webp | Black cap, seated casual look |
+| 07 | [anko-standard-04-bright-casual.webp](standard/anko-standard-04-bright-casual.webp) | 1000020062.webp | Bright casual room scene |
+| 09 | [anko-standard-05-heart-hands.webp](standard/anko-standard-05-heart-hands.webp) | 1000019982.webp | Heart-hand pose, dark streetwear |
+| 10 | [anko-standard-06-knitwear-portrait.webp](standard/anko-standard-06-knitwear-portrait.webp) | 1000019759.webp | Oversized knitwear portrait |
 
 ## Chibi Anko — separate variant
-| Ref | Source file | Suggested destination | Notes |
+Do not use these for standard-Anko facial proportions.
+
+| No. | Asset | Original source | Notes |
 |---|---|---|---|
-| ANKO-CHIBI-01 | 1000020496.webp | chibi/anko-chibi-01.webp | Peeking / oversized-eye SD treatment |
-| ANKO-CHIBI-02 | 1000020233.webp | chibi/anko-chibi-02.webp | Cute roomwear SD illustration |
-| ANKO-CHIBI-03 | 1000020097.webp | chibi/anko-chibi-03.webp | Exaggerated surprised SD expression |
+| 04 | [anko-chibi-01-peeking.webp](chibi/anko-chibi-01-peeking.webp) | 1000020496.webp | Peeking / oversized-eye SD treatment |
+| 05 | [anko-chibi-02-roomwear.webp](chibi/anko-chibi-02-roomwear.webp) | 1000020233.webp | Cute roomwear SD illustration |
+| 06 | [anko-chibi-03-surprised.webp](chibi/anko-chibi-03-surprised.webp) | 1000020097.webp | Exaggerated surprised SD expression |
 
 ## Special costume — Reaper cosplay
-| Ref | Source file | Suggested destination | Notes |
+Use only when the user explicitly requests this special costume or a related dark-fantasy theme.
+
+| No. | Asset | Original source | Notes |
 |---|---|---|---|
-| ANKO-COS-01 | 1000020022.webp | special-costume/anko-cos-01.webp | Reaper / death-god cosplay; not standard wardrobe |
+| 08 | [anko-reaper-cosplay.webp](special-costume/anko-reaper-cosplay.webp) | 1000020022.webp | Reaper / death-god cosplay; not standard wardrobe |
 
 ## Selection rules
-- Standard generation must use only ANKO-STD references.
-- Chibi generation must use ANKO-CHIBI references only for SD proportions.
-- Reaper cosplay generation may use ANKO-COS-01 for costume reference.
-- Never mix these categories unless the user explicitly requests a hybrid.
-- Source files are listed by exact original filenames. Do not rename or claim repository upload until the binary files are present in Git.
+- Standard generation: use only the six Standard Anko assets above.
+- Chibi generation: use Chibi Anko assets only for SD proportions and styling.
+- Reaper cosplay: use the Reaper asset only as a special costume reference.
+- Never mix these classes unless the user explicitly asks for a hybrid.

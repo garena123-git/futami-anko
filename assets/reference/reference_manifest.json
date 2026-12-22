@@ -1,0 +1,107 @@
+{
+  "schema_version": 1,
+  "reference_set_date": "2026-12-22",
+  "source_note": "Original user-provided images were already WebP and were committed byte-for-byte without re-encoding.",
+  "references": [
+    {
+      "id": "ANKO-STD-01",
+      "variant": "standard",
+      "source": "1000020636.webp",
+      "path": "assets/reference/standard/anko-standard-01-close-beanie.webp",
+      "bytes": 110924,
+      "sha256": "3da82a36194ab0b5dc7f61b5c9841288d7732f65b7ebe7cfc76670f43dcce526",
+      "git_blob_sha": "b4502db394b3700446153a5ce1117ca3f3dcb2eb",
+      "note": "Dark hair, pink eyes, beanie, close portrait"
+    },
+    {
+      "id": "ANKO-STD-02",
+      "variant": "standard",
+      "source": "1000020582.webp",
+      "path": "assets/reference/standard/anko-standard-02-winter-streetwear.webp",
+      "bytes": 136266,
+      "sha256": "8b86ccdd39ebeb11fe864e386270073c832d229f8fa38e4b9519c97e0350e3e7",
+      "git_blob_sha": "3d95b9b45f6d1e3aa641f1773b49e3e390f95a06",
+      "note": "Winter streetwear, three-quarter / full-body"
+    },
+    {
+      "id": "ANKO-STD-03",
+      "variant": "standard",
+      "source": "1000020528.webp",
+      "path": "assets/reference/standard/anko-standard-03-black-cap-casual.webp",
+      "bytes": 66068,
+      "sha256": "6dc7ebf16f9a723a7740c353596973c01b9ae784feb2089bc571c71e1db4b3d4",
+      "git_blob_sha": "95c4b53f742df9c9347d71a33263957de77be51a",
+      "note": "Black cap, seated casual look"
+    },
+    {
+      "id": "ANKO-CHIBI-01",
+      "variant": "chibi",
+      "source": "1000020496.webp",
+      "path": "assets/reference/chibi/anko-chibi-01-peeking.webp",
+      "bytes": 95660,
+      "sha256": "75fad499637413b665babb02ad80186b6d5a00827cdc013b7b73636ad74fb9d0",
+      "git_blob_sha": "b0f9da08a281052fa4309d964eee4f9e168fe2c4",
+      "note": "Peeking / oversized-eye SD treatment"
+    },
+    {
+      "id": "ANKO-CHIBI-02",
+      "variant": "chibi",
+      "source": "1000020233.webp",
+      "path": "assets/reference/chibi/anko-chibi-02-roomwear.webp",
+      "bytes": 183824,
+      "sha256": "d9594e27b9425d0c2fd63c377504070efecc0117ec47d4d762e1a914906bb018",
+      "git_blob_sha": "79e4a19f740006557ff64d715e04bea786fb2a2d",
+      "note": "Cute roomwear SD illustration"
+    },
+    {
+      "id": "ANKO-CHIBI-03",
+      "variant": "chibi",
+      "source": "1000020097.webp",
+      "path": "assets/reference/chibi/anko-chibi-03-surprised.webp",
+      "bytes": 130614,
+      "sha256": "5dd52f2a74f3068b7c8da6229bf1177f8299202a437a59dbfa8802e2d4884bd8",
+      "git_blob_sha": "1eec32c2e2d75d1700073d9a222c135ba5b24e15",
+      "note": "Exaggerated surprised SD expression"
+    },
+    {
+      "id": "ANKO-STD-04",
+      "variant": "standard",
+      "source": "1000020062.webp",
+      "path": "assets/reference/standard/anko-standard-04-bright-casual.webp",
+      "bytes": 135356,
+      "sha256": "3f6fe23864810d921fe16f0db9db1630dec03a9d2ff8693b4bdbee0146f35c5d",
+      "git_blob_sha": "d574ecccf9e7847158531c1a9088553ce8f114de",
+      "note": "Bright casual room scene"
+    },
+    {
+      "id": "ANKO-COS-01",
+      "variant": "special-costume",
+      "source": "1000020022.webp",
+      "path": "assets/reference/special-costume/anko-reaper-cosplay.webp",
+      "bytes": 147328,
+      "sha256": "55991560d1195dae7483a9e6188bac48a7feb3e1a53e747c0ae835d9d9c90338",
+      "git_blob_sha": "b41a08e1fe532018f4041eb76508f9db6dd3fc76",
+      "note": "Reaper / death-god cosplay; special costume only"
+    },
+    {
+      "id": "ANKO-STD-05",
+      "variant": "standard",
+      "source": "1000019982.webp",
+      "path": "assets/reference/standard/anko-standard-05-heart-hands.webp",
+      "bytes": 90744,
+      "sha256": "39a7e597dbf8b149a3dd3b63d3ee94da9e3d81bfc8e8279541bb27ef8c206aaf",
+      "git_blob_sha": "c291c5dedd83989c68c29f210e2878a39aec6dd8",
+      "note": "Heart-hand pose, dark streetwear"
+    },
+    {
+      "id": "ANKO-STD-06",
+      "variant": "standard",
+      "source": "1000019759.webp",
+      "path": "assets/reference/standard/anko-standard-06-knitwear-portrait.webp",
+      "bytes": 118140,
+      "sha256": "e6edeb73dd0cb8143f00a64826a4326b68896397086ef3ccb09eef61ddfba1f4",
+      "git_blob_sha": "e51b74fed2bc3f8a505a0361ca313e2eb0b19af1",
+      "note": "Oversized knitwear portrait"
+    }
+  ]
+}
