@@ -1,13 +1,13 @@
 # GENERATION RULES — Futami Anko
 
 ## Required workflow
-1. Read the current master profile and visual guide.
+1. Read the current master profile, visual guide, brand guide, and content strategy from the latest repository main.
 2. Decide the requested output type: standard Anko, chibi Anko, or special costume variant.
-3. Select references only from the matching classification.
-4. Select one content theme from the content strategy.
-5. Generate the image.
+3. Select references only from the matching classification in assets/reference/.
+4. Review the latest images visible in the current generation thread, when available, and avoid repeating the same outfit, pose, camera distance, and scene.
+5. Generate the image directly in the ChatGPT conversation / scheduled task thread.
 6. Review identity consistency, anatomy, styling, composition, and mobile-feed readability.
-7. Register only accepted outputs in the gallery and record generation metadata.
+7. Display the finished image in the thread. The user can decide whether to post it to X.
 
 ## Reference selection rules
 - Standard Anko: use references 01, 02, 03, 07, 09, and 10.
@@ -16,6 +16,7 @@
 - Never mix chibi references into a standard Anko generation.
 - Never treat the reaper cosplay as standard everyday clothing.
 - If the intended type is unclear, default to standard Anko and use standard references only.
+- If binary reference images can be visually opened in the scheduled run, use the matching image(s) as image references. If they cannot be opened, use the repository's detailed Visual Guide and Reference Index, and do not claim direct pixel-level reference comparison was performed.
 
 ## Prompt priorities
 1. Correct variant classification and character identity.
@@ -34,17 +35,15 @@
 - Avoid excessive sexualization; keep styling tasteful and fashion-led.
 - Do not add text, logos, or watermarks unless the brief explicitly requests them.
 
-## Output metadata
-For every accepted image, record:
-- asset filename
-- creation date and time (JST)
-- theme / category
-- variant (standard / chibi / special-costume)
-- aspect ratio
-- prompt or prompt file reference
-- reference assets used
-- review status
-- short notes on deviations or successful experiments
+## Output / presentation
+- The generated image itself is the deliverable. Show it directly in the ChatGPT thread.
+- Do not upload daily generated images to GitHub.
+- Do not create or update gallery assets, generation logs, Base64 transfer packs, image manifests, or Git commits for daily generations.
+- Do not automatically post to X.
+- An optional short caption may be suggested separately, but do not force first-person character dialogue or audience-engagement bait.
+- The scheduled run should create at most one new image per run and state its theme / variant in a concise note.
 
 ## Automation safety
-A scheduled run must not overwrite existing gallery assets. Use unique filenames. If image generation or repository upload is unavailable, report the blocker and do not claim the image was saved.
+- Read the latest repository main before generation; treat it as the source of truth for character and visual rules.
+- Preserve the ten approved reference images in Git. They are reference assets, not generated-output storage.
+- If generation fails, report the blocker in the thread. Never claim an image was saved to Git.
