@@ -1,13 +1,13 @@
 {
   "timezone": "Asia/Tokyo",
-  "status": "active",
+  "status": "pending_automation_slot",
   "target_cadence": "1 image per day",
   "preferred_post_time": "06:30",
   "generation_limit_per_run": 1,
   "publish_automatically": false,
   "requires_quality_review": true,
   "notes": [
-    "Daily production is scheduled for 06:30 JST.",
+    "Target production time is 06:30 JST, but no ChatGPT automation is active yet because the account is at its scheduled-task limit.",
     "Generate Standard Anko by default. Chibi and Reaper cosplay are separate variants and must not be used in the daily default rotation.",
     "Save accepted generated files to the gallery with review_status pending_user_review; do not post to X automatically.",
     "Use the repository WebP upload workflow and verify Git Blob SHA after upload.",
