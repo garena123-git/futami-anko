@@ -10,7 +10,8 @@
 - 旧コンセプト「目が合っちゃった」は現行の投稿コンセプトとして使用しない。
 
 ## 正本
-- [ANKO_CHARACTER_BIBLE](specs/ANKO_CHARACTER_BIBLE.md) — 全体像を把握するための統合設定書\n- [MASTER_PROFILE](specs/MASTER_PROFILE.md)
+- [ANKO_CHARACTER_BIBLE](specs/ANKO_CHARACTER_BIBLE.md) — 全体像を把握するための統合設定書 
+- [MASTER_PROFILE](specs/MASTER_PROFILE.md)
 - [VISUAL_GUIDE](specs/VISUAL_GUIDE.md)
 - [BRAND_GUIDE](specs/BRAND_GUIDE.md)
 - [GENERATION_RULES](specs/GENERATION_RULES.md)
@@ -32,4 +33,4 @@ Git上の参照画像を追加・更新する場合のみ、次の検証済み�
 日々の生成物はGitへ登録しません。
 
 ## 運用設定
-[schedule/production_plan.json](schedule/production_plan.json) — 06:30 JST、1日1枚、Standard Ankoが既定。出力先はChatGPTスレッドです。
+[schedule/production_plan.json](schedule/production_plan.json) — 06:30 JST、1回5枚、縦長9:16、Standard Ankoが既定。構図履歴は14日分を管理し、出力先はChatGPTスレッドです。
