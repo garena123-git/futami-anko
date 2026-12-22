@@ -1,17 +1,20 @@
 {
   "timezone": "Asia/Tokyo",
-  "status": "pending_automation_slot",
+  "status": "active",
   "target_cadence": "1 image per day",
-  "preferred_post_time": "06:30",
+  "preferred_generation_time": "06:30",
   "generation_limit_per_run": 1,
-  "publish_automatically": false,
+  "default_variant": "standard",
+  "output_mode": "display_in_chatgpt_task_thread",
+  "save_generated_images_to_git": false,
+  "keep_reference_images_in_git": true,
+  "publish_automatically_to_x": false,
   "requires_quality_review": true,
   "notes": [
-    "Target production time is 06:30 JST, but no ChatGPT automation is active yet because the account is at its scheduled-task limit.",
-    "Generate Standard Anko by default. Chibi and Reaper cosplay are separate variants and must not be used in the daily default rotation.",
-    "Save accepted generated files to the gallery with review_status pending_user_review; do not post to X automatically.",
-    "Use the repository WebP upload workflow and verify Git Blob SHA after upload.",
-    "Do not publish or commit an image unless generation and quality review succeed.",
-    "Reconsider two images per day only after daily identity consistency and storage are reliable."
+    "Daily generated images are delivered directly in the ChatGPT scheduled task thread.",
+    "Do not upload or commit generated outputs, manifests, transfer chunks, or generation logs to Git.",
+    "Git is the source of truth for manuals, character settings, and the ten approved reference images.",
+    "Standard Anko is the default. Chibi and Reaper cosplay remain separate explicit variants.",
+    "The user decides whether to publish an image to X."
   ]
 }
