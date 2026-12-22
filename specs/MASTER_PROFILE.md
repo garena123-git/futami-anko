@@ -1,0 +1,29 @@
+# MASTER PROFILE — Futami Anko
+
+## Identity
+- Japanese name: 二見杏胡
+- Romanized name: Futami Anko
+- Project: independent visual character / image-first social brand
+
+## Character impression
+A cute, fashion-conscious gaming-gothic girl with a playful, slightly mischievous expression. Her visual appeal comes from expressive eyes, distinctive hair ornaments, layered accessories, and a strong black-and-magenta styling language.
+
+## Identity anchors
+1. Dark brown to near-black long hair.
+2. Vivid pink / magenta eyes.
+3. Pink or magenta hair ornaments, often floral, heart, cross, or game-inspired.
+4. Black-dominant fashion with magenta accents.
+5. Expressive, polished face design; retain a recognizable eye shape and facial proportions.
+6. Gaming-culture motifs used as accessories or graphic details.
+
+## Flexible attributes
+- Hair arrangement: twin tails, loose long hair, half-up, straight styles.
+- Headwear: knit beanie, cap, headband, or no headwear.
+- Outfit: gothic streetwear, oversized knitwear, casual roomwear, seasonal fashion.
+- Expression, pose, camera distance, setting, lighting, and props.
+
+## Do not assume
+Age, height, body measurements, biography, occupation, or other personal facts are not established in this initial visual specification. Do not invent them as fixed canon.
+
+## Operating principle
+The character should remain recognizable across stylistic and outfit variation. Preserve the identity anchors before adding novelty.
