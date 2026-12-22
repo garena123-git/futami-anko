@@ -1,0 +1,6 @@
+{
+  "schema_version": 1,
+  "retention_days": 14,
+  "purpose": "Lightweight pose and composition metadata only; never store generated image binaries or full prompts.",
+  "records": []
+}
