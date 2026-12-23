@@ -62,6 +62,51 @@
       "outfit_summary": "black oversized sweater with magenta cross pattern",
       "distinctive_props": "phone, bunny mug, strawberry cake, candle",
       "silhouette_notes": "high ponytail, bent elbow and phone create diagonal"
+    },
+    {
+      "date": "2026-12-24",
+      "variant": "standard",
+      "aspect_ratio": "9:16",
+      "scene": "Bright late-December shrine approach during year-end New Year preparations; clear winter daylight and bare trees",
+      "camera_distance": "full-body three-quarter",
+      "camera_angle": "eye-level, slightly off-axis",
+      "subject_placement": "right third with torii gate and open stone approach on left",
+      "body_orientation": "standing at a stone wall, torso turned toward shrine",
+      "pose_action": "pausing and looking toward the shrine preparations",
+      "expression_gaze": "quiet observant side gaze",
+      "outfit_summary": "long black winter coat, magenta scarf, dark skirt and platform boots",
+      "distinctive_props": "small gaming-themed shoulder bag, shrine rope preparations",
+      "silhouette_notes": "long dark twin ponytails; full coat silhouette against open shrine architecture"
+    },
+    {
+      "date": "2026-12-24",
+      "variant": "standard",
+      "aspect_ratio": "9:16",
+      "scene": "Snowy winter café at night, warm interior lights against cold blue outdoor trees",
+      "camera_distance": "medium close-up",
+      "camera_angle": "slightly elevated side three-quarter",
+      "subject_placement": "left foreground with bunny mug and table in lower right",
+      "body_orientation": "seated sideways at window counter",
+      "pose_action": "resting cheek lightly on one hand while looking past the window",
+      "expression_gaze": "relaxed, thoughtful sidelong gaze",
+      "outfit_summary": "oversized black knit with magenta details and winter scarf",
+      "distinctive_props": "bunny mug, hot drink, candle, snowy window",
+      "silhouette_notes": "sweater sleeve and bent arm frame the face; mug anchors lower-right foreground"
+    },
+    {
+      "date": "2026-12-24",
+      "variant": "standard",
+      "aspect_ratio": "9:16",
+      "scene": "Snowy illuminated city promenade at night with warm winter lights",
+      "camera_distance": "medium shot",
+      "camera_angle": "slightly low rear-side three-quarter",
+      "subject_placement": "right half with snowy railing leading diagonally from lower left",
+      "body_orientation": "turned partly away from camera toward the illuminated street",
+      "pose_action": "leaning lightly on railing and lifting scarf against cold air",
+      "expression_gaze": "upward profile gaze toward lights",
+      "outfit_summary": "black padded street jacket, magenta plaid scarf, dark skirt",
+      "distinctive_props": "snow-covered railing, winter illumination, visible breath",
+      "silhouette_notes": "long magenta-streaked hair falling behind shoulder; diagonal railing creates depth"
     }
   ]
 }
