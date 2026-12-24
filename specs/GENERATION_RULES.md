@@ -1,16 +1,17 @@
 # GENERATION RULES — Futami Anko
 
 ## Required workflow
-1. Read the current master profile, visual guide, brand guide, content strategy, composition history, and production plan from the latest repository main.
-2. Decide the requested output type: standard Anko, chibi Anko, or special costume variant.
-3. Select references only from the matching classification in assets/reference/.
-4. Review the latest 14 days of composition / pose metadata. Avoid a new image that gives a similar overall impression to a recent one.
-5. Plan five distinct image concepts for the run. Each must have a clearly different pose AND composition, not merely a different outfit or background.
-6. Generate five separate images, one image per concept. Do not combine them into a collage or contact sheet.
-7. Review each image for identity consistency, anatomy, styling, candid-photo quality, composition, and mobile-feed readability.
-8. Display the five separate outputs directly in the ChatGPT conversation / scheduled task thread.
-9. Record concise metadata for each successfully generated image in schedule/composition_history.json, retaining a rolling 14-day history. Never store the image binary itself.
-10. The user decides whether to post any image to X.
+1. Read the current master profile, visual guide, brand guide, content strategy, expression/activity diversity guide, composition history, and production plan from the latest repository main.
+2. Determine the current date in Asia/Tokyo and ground the default scene, wardrobe, light, vegetation, weather, and environmental details in the current season in Japan, unless the user specifies another setting.
+3. Decide the requested output type: standard Anko, chibi Anko, or special costume variant.
+4. Select references only from the matching classification in assets/reference/.
+5. Review the latest 14 days of composition / pose metadata and the recent batch pattern. Avoid repeated overall impressions and overused expression, gaze, activity, or environment choices.
+6. Plan five distinct image concepts for the run. Each must have a clearly different pose AND composition, not merely a different outfit or background. Give each a concrete action, expression, and motivated gaze target.
+7. Generate five separate images, one image per concept. Do not combine them into a collage or contact sheet.
+8. Review each image for identity consistency, anatomy, styling, seasonal plausibility, candid-photo quality, composition, and mobile-feed readability.
+9. Display the five separate outputs directly in the ChatGPT conversation / scheduled task thread.
+10. Record concise metadata for each successfully generated image in schedule/composition_history.json, retaining a rolling 14-day history. Never store the image binary itself.
+11. The user decides whether to post any image to X.
 
 ## Reference selection rules
 - Standard Anko: use references 01, 02, 03, 07, 09, and 10.
@@ -27,20 +28,33 @@
 3. Hair and eye identity anchors.
 4. Black / magenta palette, with only a tiny emerald accent.
 5. Restrained accessory styling.
-6. Candid street-snap scene and believable interaction.
-7. A distinct pose, camera position, distance, and composition.
-8. Lighting, rendering, and subtle photographic atmosphere.
-9. Optional graphic details.
+6. Current-season Japanese setting and plausible seasonal wardrobe.
+7. Concrete, scene-motivated activity and expression.
+8. Candid street-snap scene and believable interaction.
+9. A distinct pose, camera position, distance, and composition.
+10. Lighting, rendering, and subtle photographic atmosphere.
+11. Optional graphic details.
 
 ## Five-image diversity requirements
 - Produce five separate candidates per scheduled run, with five individually authored scene prompts.
 - All five must use vertical 9:16 unless the user explicitly requests otherwise.
-- Every candidate must differ in both pose and composition. Vary at least camera distance, camera angle, subject placement, body orientation, gesture / action, and environmental framing across the set.
-- Use a mix such as close environmental portrait, three-quarter candid, full-body walking / interaction, side-profile moment, and over-shoulder or low/high-angle scene. These are examples, not a fixed rotation.
-- Do not make five near-identical portraits with only facial expressions or props changed.
-- Compare against the rolling 14-day history and reject concepts that repeat a similar silhouette, gesture, camera angle, crop, or subject-to-background arrangement.
-- Keep enough variation across the five candidates themselves; avoid repeating the same pose family within one run.
+- Every candidate must differ in both pose and composition. Vary camera distance, camera angle, subject placement, body orientation, gesture / action, and environmental framing across the set.
+- Assign the five editorial roles described in CONTENT_STRATEGY.md, but do not turn them into fixed shot templates.
+- Each image must have a concrete action, a selected expression family, and a gaze target motivated by the scene.
+- Across one batch, include meaningful emotional variety. Do not default most images to wistful / pensive expressions.
+- Vary gaze targets: camera, nearby object, phone, task, another person, path, or distant view. Direct camera gaze is allowed when natural.
+- Avoid making cafés the default indoor location. Rotate rooms, arcades, shops, bookstores, stations, convenience stores, and other believable spaces.
+- Do not rely on changing background or outfit alone to create diversity.
+- Compare against the rolling 14-day history and recent batch patterns; actively compensate for overused expressions, gaze directions, actions, and environment categories.
 - If fewer than five usable outputs can be generated, show the actual successful count and explain the blocker. Never claim five were completed if they were not.
+
+## Seasonal grounding
+- Japan is the default seasonal reference unless the user specifies otherwise.
+- Recent generations and reference examples must not override the actual current season.
+- Use several consistent cues rather than one token prop: outfit layers, daylight, vegetation, weather, ground conditions, seasonal objects, and local events.
+- Winter does not automatically mean snow. Use weather plausible for the depicted Japanese region.
+- Reject obvious seasonal contradictions, such as autumn foliage and light autumn clothing in a late-December urban Japan scene without a story reason.
+- See EXPRESSION_ACTIVITY_DIVERSITY_GUIDE.md for detailed seasonal and diversity direction.
 
 ## Visual identity and styling rules
 - Standard Anko has long dark brown / near-black hair and vivid pink / magenta eyes.
@@ -59,6 +73,7 @@
 - Avoid malformed hands, fused fingers, broken jewelry, impossible straps, and inconsistent clothing construction.
 - Avoid excessive sexualization; keep styling tasteful and fashion-led.
 - Avoid static catalog / character-sheet posing as the default; favor believable candid moments.
+- Avoid repetitive passive poses, distant upward gazes, and pensive expressions across a batch.
 - Avoid heavy baked-in blur, grain, glow, or filters. Leave room for the user's Snapseed finishing pass.
 
 ## Output / presentation
@@ -68,6 +83,7 @@
 - A concise caption may be suggested separately, but do not force first-person character dialogue or audience-engagement bait.
 - Record only lightweight composition / pose metadata in schedule/composition_history.json. This is the sole exception to the no-generation-log rule; never store image files, image payloads, or full prompts there.
 - Each record should include date, variant, aspect ratio, scene / setting, camera distance and angle, subject placement, body orientation, pose / action, expression, and distinctive props / silhouette notes.
+- Use pose_action for the concrete activity; expression_gaze for emotional tone and gaze target; scene for season-relevant environmental cues.
 - Keep only the most recent 14 days of records. Do not record failed generations as completed images.
 
 ## Automation safety
