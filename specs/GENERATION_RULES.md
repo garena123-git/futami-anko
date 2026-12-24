@@ -7,11 +7,13 @@
 4. Select references only from the matching classification in assets/reference/.
 5. Review the latest 14 days of composition / pose metadata and the recent batch pattern. Avoid repeated overall impressions and overused expression, gaze, activity, or environment choices.
 6. Plan five distinct image concepts for the run. Each must have a clearly different pose AND composition, not merely a different outfit or background. Give each a concrete action, expression, and motivated gaze target.
-7. Generate five separate images, one image per concept. Do not combine them into a collage or contact sheet.
-8. Review each image for identity consistency, anatomy, styling, seasonal plausibility, candid-photo quality, composition, and mobile-feed readability.
-9. Display the five separate outputs directly in the ChatGPT conversation / scheduled task thread.
-10. Record concise metadata for each successfully generated image in schedule/composition_history.json, retaining a rolling 14-day history. Never store the image binary itself.
-11. The user decides whether to post any image to X.
+7. Before the first image generation, post a concise five-item plan log in the existing ChatGPT thread. Each item states its editorial role / working title, action and location, expression and gaze, camera / composition distinction, and seasonal or wardrobe cue. Do not reveal full prompts or hidden reasoning.
+8. Generate five separate images, one image per concept. Do not combine them into a collage or contact sheet.
+9. Display each successful image separately in the ChatGPT thread.
+10. After displaying the images, self-review each actual output individually for identity, expression / gaze, anatomy / clothing / props, seasonal plausibility, composition, and mobile readability. Mark each as 良好 / 要注意 / 要修正 and give a concise evidence-based reason. Do not claim a feature is correct if it cannot be verified visually. Correct or recommend targeted regeneration for material defects where feasible.
+11. Give a short batch-level review noting the strongest differentiation, any recurring weakness, and one future test direction.
+12. Record concise metadata for each successfully generated image in schedule/composition_history.json, retaining a rolling 14-day history. Never store image binaries or full prompts.
+13. The user decides whether to post any image to X.
 
 ## Reference selection rules
 - Standard Anko: use references 01, 02, 03, 07, 09, and 10.

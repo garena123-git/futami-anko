@@ -136,7 +136,37 @@ Across one batch:
 
 Across recent runs, review the 14-day composition history and also consider the last five batches qualitatively. If a dimension has been overused (for example, café interiors, upward gazes, or pensive expressions), deliberately choose underrepresented alternatives.
 
-## 8. Lightweight diversity review
+## 8. Pre-generation plan log in the conversation
+
+Before generating any image, publish a concise plan in the existing ChatGPT conversation thread. This is a visible editorial log, not a full prompt dump.
+
+For each of the five planned images, include:
+- editorial role / short working title;
+- concrete action and location;
+- expression and gaze target;
+- camera distance / angle and key composition distinction;
+- one or two seasonal or wardrobe cues.
+
+Keep each entry to one compact line or short bullet. Include the date and season once in the heading. Do not include hidden reasoning, full prompts, or lengthy explanations. The plan must appear before the first generated image, not as a retrospective caption.
+
+If a material change becomes necessary during generation, briefly note the change in the thread so the plan and delivered images remain traceable.
+
+## 9. Post-generation self-review
+
+After displaying the generated images, review the actual outputs individually. Do not assess only the prompts or assume the intended result was achieved.
+
+For each successful image, give a concise review covering:
+- identity: hair, eyes, face, and recognizable Anko styling;
+- expression / gaze: whether the emotion reads clearly and the gaze fits the action;
+- anatomy / construction: hands, limbs, clothing, accessories, and props;
+- scene / season: environmental and wardrobe plausibility;
+- composition: distinctiveness, focal hierarchy, and mobile-feed readability.
+
+Use a simple outcome such as `良好`, `要注意`, or `要修正`, followed by one brief reason. Mention visible defects honestly; do not describe an unverified detail as correct. If an image has a material defect and can reasonably be corrected, recommend or perform a targeted regeneration rather than silently passing it. If correction is not possible, state the limitation.
+
+Finish with a short batch-level note: what differentiated the five images, any repeated weakness, and one useful direction to test in a future batch. The self-review is an editorial quality check, not a claim of objective scoring.
+
+## 10. Lightweight diversity review and history
 
 Before generation, perform a short planning audit:
 - Season: Does the setting visibly match the current Japanese season?
@@ -154,7 +184,7 @@ After generation, review the actual images, not only the prompts. Record success
 
 Do not add generated image files, full prompts, Base64, or image manifests to Git. If the history schema is extended later, preserve the same lightweight-metadata-only rule.
 
-## 9. Identity and quality remain non-negotiable
+## 11. Identity and quality remain non-negotiable
 
 Expression and activity variation must never override Standard Anko identity:
 - long dark brown / near-black hair;
