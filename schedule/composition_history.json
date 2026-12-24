@@ -182,6 +182,66 @@
       "outfit_summary": "black winter coat and magenta-gray plaid scarf",
       "distinctive_props": "pink-bow shoulder bag, illuminated trees, snowy railing",
       "silhouette_notes": "foreshortened arm dominates foreground; windblown hair frames face"
+    },
+    {
+      "date": "2026-12-25",
+      "variant": "standard",
+      "aspect_ratio": "9:16",
+      "scene": "Christmas apartment window at night; decorated tree, candles and warm interior against cool city lights",
+      "camera_distance": "medium three-quarter",
+      "camera_angle": "eye-level side-rear three-quarter",
+      "subject_placement": "left-center, window fills right side",
+      "body_orientation": "standing sideways with torso turned toward window",
+      "pose_action": "holding curtain aside and lightly touching window glass",
+      "expression_gaze": "gentle reflective smile, gaze toward city lights",
+      "outfit_summary": "oversized black cable-knit sweater with magenta sleeve ribbons and dark pleated skirt",
+      "distinctive_props": "Christmas tree, candles, bunny cushion",
+      "silhouette_notes": "long hair draped down back; raised forearm frames window"
+    },
+    {
+      "date": "2026-12-25",
+      "variant": "standard",
+      "aspect_ratio": "9:16",
+      "scene": "Christmas night market with illuminated trees and soft snowfall",
+      "camera_distance": "close medium",
+      "camera_angle": "slightly low frontal three-quarter",
+      "subject_placement": "face upper center, gift box fills lower foreground",
+      "body_orientation": "leaning forward with both arms extended",
+      "pose_action": "offering a black present tied with a magenta bow",
+      "expression_gaze": "warm open smile, gaze toward viewer",
+      "outfit_summary": "black fur-trimmed winter coat and magenta plaid scarf",
+      "distinctive_props": "black gift box, magenta bow, holiday lights",
+      "silhouette_notes": "forward arms create strong foreground perspective"
+    },
+    {
+      "date": "2026-12-25",
+      "variant": "standard",
+      "aspect_ratio": "9:16",
+      "scene": "Christmas market night with decorated tree and warm bokeh",
+      "camera_distance": "close medium",
+      "camera_angle": "slightly elevated frontal three-quarter",
+      "subject_placement": "center, red gift occupies lower foreground",
+      "body_orientation": "upper body leaning forward",
+      "pose_action": "presenting a red snowflake-patterned gift with both hands",
+      "expression_gaze": "cheerful blushing smile, gaze toward viewer",
+      "outfit_summary": "black winter coat with white fur trim, red Santa hat and magenta-black plaid scarf",
+      "distinctive_props": "red wrapped gift, illuminated Christmas tree",
+      "silhouette_notes": "hat and scarf frame face; gift dominates lower frame"
+    },
+    {
+      "date": "2026-12-25",
+      "variant": "standard",
+      "aspect_ratio": "9:16",
+      "scene": "Christmas market stall at night, decorated greenery and warm lantern light",
+      "camera_distance": "medium close-up",
+      "camera_angle": "eye-level side three-quarter",
+      "subject_placement": "right-center, cup held near face on left",
+      "body_orientation": "seated or leaning against market counter",
+      "pose_action": "warming both hands around a whipped-cream holiday drink",
+      "expression_gaze": "bright delighted smile, gaze toward cup",
+      "outfit_summary": "black winter coat, magenta plaid scarf and burgundy knit gloves",
+      "distinctive_props": "red snowflake cup, holiday stall lights",
+      "silhouette_notes": "large scarf and raised cup create compact upper-body silhouette"
     }
   ]
 }
