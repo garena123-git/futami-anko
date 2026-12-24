@@ -10,12 +10,13 @@
 - 旧コンセプト「目が合っちゃった」は現行の投稿コンセプトとして使用しない。
 
 ## 正本
-- [ANKO_CHARACTER_BIBLE](specs/ANKO_CHARACTER_BIBLE.md) — 全体像を把握するための統合設定書 
+- [ANKO_CHARACTER_BIBLE](specs/ANKO_CHARACTER_BIBLE.md) — 全体像を把握するための統合設定書
 - [MASTER_PROFILE](specs/MASTER_PROFILE.md)
 - [VISUAL_GUIDE](specs/VISUAL_GUIDE.md)
 - [BRAND_GUIDE](specs/BRAND_GUIDE.md)
 - [GENERATION_RULES](specs/GENERATION_RULES.md)
 - [CONTENT_STRATEGY](specs/CONTENT_STRATEGY.md)
+- [EXPRESSION_ACTIVITY_DIVERSITY_GUIDE](specs/EXPRESSION_ACTIVITY_DIVERSITY_GUIDE.md) — 季節感・表情・視線・行動・環境・カメラの多様性
 - [REFERENCE_INDEX](assets/reference/REFERENCE_INDEX.md)
 - [Reference manifest](assets/reference/reference_manifest.json)
 - [Composition history](schedule/composition_history.json) — 直近14日分の構図・ポーズメタデータ
