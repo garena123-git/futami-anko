@@ -1,7 +1,7 @@
 # VISUAL GUIDE — Futami Anko
 
 ## Current visual baseline
-Based on the approved reference images and the additional autumn 2026 visual direction supplied by the user. The ten approved references are classified in [REFERENCE_INDEX.md](../assets/reference/REFERENCE_INDEX.md). The additional examples define the intended photographic mood, color treatment, and framing; they do not replace the classified identity references.
+Based on the approved reference images and the additional user-supplied visual direction. The ten approved references are classified in [REFERENCE_INDEX.md](../assets/reference/REFERENCE_INDEX.md). Additional examples define photographic mood, color treatment, and framing; they do not replace classified identity references or dictate the season of future scenes.
 
 ## Standard Anko — identity anchors
 - Hair: long, dark brown / near-black; magenta highlights or rim-lit strands may appear.
@@ -24,6 +24,13 @@ The image should often feel like a moment captured while Anko is simply present 
 - The pose can be expressive, but should feel physically plausible and connected to the scene.
 - Mix indoor and outdoor locations, day/night, seasonal settings, and quiet everyday moments.
 - Do not make every image a direct-to-camera portrait. Use looking away, profile, over-shoulder, environmental interaction, and varied camera distances.
+- Do not make looking away the default either. Choose gaze direction from the action; direct-to-camera moments are welcome when natural.
+
+## Seasonal grounding
+- Unless the user specifies another place or season, ground scenes in the current season in Japan.
+- Seasonal cues should agree across wardrobe, daylight, vegetation, weather, ground conditions, and local details.
+- Recent generated images and older visual references must not override the actual current season.
+- Winter does not automatically mean snow; use plausible local conditions. See [EXPRESSION_ACTIVITY_DIVERSITY_GUIDE.md](EXPRESSION_ACTIVITY_DIVERSITY_GUIDE.md).
 
 ## Aspect ratio and framing
 - Default: vertical 9:16.
@@ -37,7 +44,7 @@ Primary direction: dark cute / gaming gothic / street fashion.
 - Magenta / hot pink as accent color.
 - Oversized knitwear, hoodies, layered tops, skirts, and coordinated accessories.
 - Gaming motifs may appear on bags, charms, patches, or jewelry.
-- Seasonal outfits are welcome if the character identity remains clear.
+- Seasonal outfits are welcome if the character identity remains clear and the outfit matches the current setting.
 
 ## Accessory restraint — explicit limit
 - Earrings and piercings: **maximum two items per ear**. This is a hard limit, not a target.
@@ -71,6 +78,7 @@ Do not bake in heavy blur, strong grain, extreme chromatic aberration, or intens
 6. Earrings / piercings do not exceed two per ear; other accessories remain selective.
 7. Hands, jewelry, clothing construction, and props are visually coherent.
 8. Composition reads clearly on a phone screen and feels like a captured moment, not a generic posed portrait.
+9. Expression, gaze, action, and season are varied and motivated by the scene.
 
 ## Reference priority
-Use the correctly classified approved image(s) as the primary identity source. The additional user-supplied autumn 2026 examples guide mood, photographic framing, and finishing direction. Text rules are a guide, not a substitute for references.
+Use the correctly classified approved image(s) as the primary identity source. Additional user-supplied examples guide mood, photographic framing, and finishing direction; they are not a substitute for classified references and do not set the season for future generations. Text rules are a guide, not a substitute for references.
