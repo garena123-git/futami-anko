@@ -257,6 +257,36 @@
       "outfit_summary": "fitted deep-red Santa costume with white faux-fur trim, black ribbon details, Santa hat and dark thigh-high stockings",
       "distinctive_props": "Santa hat, bell choker, wrapped presents, Christmas tree bokeh",
       "silhouette_notes": "forward-leaning pose and Santa hat frame face; festive red silhouette contrasts with dark hair and magenta accents"
+    },
+    {
+      "date": "2026-12-26",
+      "variant": "standard",
+      "aspect_ratio": "9:16",
+      "scene": "Winter station concourse at blue hour; condensation on glass, blurred platform lights and city beyond",
+      "camera_distance": "medium three-quarter",
+      "camera_angle": "eye-level side angle",
+      "subject_placement": "left-center with fogged glass filling right side",
+      "body_orientation": "standing sideways toward glass",
+      "pose_action": "drawing a small curve on condensation with index finger",
+      "expression_gaze": "quiet pensive side gaze toward fingertip",
+      "outfit_summary": "oversized black winter coat, deep magenta scarf, dark skirt and tights",
+      "distinctive_props": "fogged glass, station reflections, geometric magenta hair clip",
+      "silhouette_notes": "long hair and scarf fall vertically; raised hand creates diagonal toward glass"
+    },
+    {
+      "date": "2026-12-26",
+      "variant": "standard",
+      "aspect_ratio": "9:16",
+      "scene": "Winter station concourse at blue hour; wet floor reflections, steel beams and glass partition",
+      "camera_distance": "medium full-body",
+      "camera_angle": "eye-level profile three-quarter",
+      "subject_placement": "left third with reflective window and open station depth to right",
+      "body_orientation": "side-on, torso angled toward window",
+      "pose_action": "tracing a small arc on fogged glass with one finger while pausing beside the window",
+      "expression_gaze": "calm observant profile gaze at the glass",
+      "outfit_summary": "black long coat, magenta scarf, dark pleated skirt, tights and compact shoulder bag",
+      "distinctive_props": "fogged glass, station architecture, small bunny bag charm",
+      "silhouette_notes": "full coat silhouette and extended arm; long hair trails down back"
     }
   ]
 }
