@@ -242,6 +242,21 @@
       "outfit_summary": "black winter coat, magenta plaid scarf and burgundy knit gloves",
       "distinctive_props": "red snowflake cup, holiday stall lights",
       "silhouette_notes": "large scarf and raised cup create compact upper-body silhouette"
+    },
+    {
+      "date": "2026-12-25",
+      "variant": "standard",
+      "aspect_ratio": "9:16",
+      "scene": "Cozy Christmas bedroom or living room with glowing tree, wrapped gifts and warm candlelight",
+      "camera_distance": "close medium three-quarter",
+      "camera_angle": "slightly high frontal angle",
+      "subject_placement": "center foreground, leaning toward viewer",
+      "body_orientation": "kneeling and leaning forward with shoulders slightly hunched",
+      "pose_action": "posing in a tasteful red Santa-inspired mini dress with white faux-fur trim, one hand braced on cushion",
+      "expression_gaze": "deeply blushing, embarrassed pout with narrowed sidelong gaze toward viewer",
+      "outfit_summary": "fitted deep-red Santa costume with white faux-fur trim, black ribbon details, Santa hat and dark thigh-high stockings",
+      "distinctive_props": "Santa hat, bell choker, wrapped presents, Christmas tree bokeh",
+      "silhouette_notes": "forward-leaning pose and Santa hat frame face; festive red silhouette contrasts with dark hair and magenta accents"
     }
   ]
 }
