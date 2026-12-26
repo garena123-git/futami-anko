@@ -93,3 +93,21 @@
 - Preserve the ten approved reference images in Git. They are reference assets, not generated-output storage.
 - If generation or metadata write fails, report the exact blocker. Never claim an image was saved to Git.
 - Use a fresh main HEAD when writing metadata. Do not overwrite concurrent changes based on stale content; re-fetch and retry safely if the file SHA changed.
+
+
+## Sequential one-image execution protocol
+
+- A daily five-image batch must be executed as five separate scheduled conversation turns, not as five image-generation calls inside one turn.
+- Each turn may issue exactly one image-generation request and must target exactly one standalone image.
+- Never request five images in one call, never request a multi-image output, and never describe the requested output as a set, sheet, grid, sequence of panels, or collection within the image prompt.
+- Slot 1 reads the latest Git main and the rolling 14-day composition history, writes the five-concept plan log to the existing ChatGPT thread, and generates only concept 1.
+- Slots 2–4 read the plan already posted earlier in the same thread and generate only their assigned concept. They must not regenerate earlier concepts or create a new batch plan unless the original plan is missing or materially invalid.
+- Slot 5 generates only concept 5, then reviews the successful images from the current batch and updates the rolling composition history with successful images only.
+- All five slots must use the same existing ChatGPT conversation thread so the plan and prior outputs remain available across turns.
+- Each slot must explicitly request one standalone image, one continuous scene, and one camera frame. The prompt must explicitly prohibit collage, multi-panel layout, split screen, contact sheet, storyboard, image grid, diptych, triptych, and multiple scenes.
+- Inspect the actual output after each generation call. A multi-panel or multi-scene output is invalid and must not be displayed or counted as a successful image.
+- If a slot produces an invalid collage, retry only that slot once with a shorter prompt that describes one subject, one action, one location, and one camera frame. Do not issue a second image request in the same turn if the first result is valid.
+- If the retry is also invalid or generation is unavailable, report that slot as failed and continue with the next scheduled slot. Never crop panels out of a collage or count them as independent images.
+- Preserve successful images from earlier slots if a later slot fails. The daily result is the actual number of valid standalone images, not a forced target of five.
+- Do not write composition metadata at slots 1–4. Slot 5 must re-fetch the latest main and target file SHA before writing, merge concurrent changes safely, and record only the successful images from the current batch.
+- The final batch review and Git metadata update belong to slot 5. If slot 5 fails, report that the final review / metadata update remains incomplete; do not imply it occurred.
