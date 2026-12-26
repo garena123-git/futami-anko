@@ -25,7 +25,9 @@
     "Do not upload or commit generated images, gallery assets, image manifests, or Base64 transfer chunks.",
     "Git is the source of truth for manuals, character settings, approved reference images, and lightweight composition metadata history.",
     "Standard Anko is the default. Chibi and Reaper cosplay remain separate explicit variants.",
-    "The user decides whether to publish an image to X."
+    "The user decides whether to publish an image to X.",
+    "Thread lifecycle: review for rollover after 3 production days; usual window 3–5 days. Also review around 30–40 substantive turns or when context confusion accumulates. Decide only after Slot 5; never split a daily batch.",
+    "A new conversation does not automatically retarget an existing_chat automation. Verify and explicitly reconfigure the saved task destination before the next Slot 1; never claim a retarget without verification."
   ],
   "default_aspect_ratio": "9:16",
   "composition_history_path": "schedule/composition_history.json",
@@ -60,5 +62,33 @@
       "time": "10:30",
       "role": "generate_concept_5_then_review_and_record"
     }
-  ]
+  ],
+  "thread_lifecycle": {
+    "policy": "rolling_thread_with_checkpointed_rollover",
+    "target_window_days": {
+      "review_after": 3,
+      "usual_range": [
+        3,
+        5
+      ]
+    },
+    "soft_turn_threshold": {
+      "min": 30,
+      "max": 40,
+      "meaning": "substantive turns; review rather than automatic cut-off"
+    },
+    "rollover_checkpoint": "after_slot_5_only",
+    "mid_batch_rule": "never split a daily five-slot batch across threads",
+    "handoff_required_fields": [
+      "latest_main_head",
+      "canonical_files_read",
+      "five_slot_status",
+      "valid_image_count",
+      "composition_history_state",
+      "unresolved_issues",
+      "next_expected_slot"
+    ],
+    "new_thread_authority": "user creates/selects the new thread; automation destination must be separately retargeted and verified",
+    "archive_policy": "keep previous thread as archive"
+  }
 }

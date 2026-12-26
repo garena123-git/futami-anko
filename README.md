@@ -20,6 +20,7 @@
 - [REFERENCE_INDEX](assets/reference/REFERENCE_INDEX.md)
 - [Reference manifest](assets/reference/reference_manifest.json)
 - [Composition history](schedule/composition_history.json) — 直近14日分の構図・ポーズメタデータ
+- [Thread lifecycle](docs/THREAD_LIFECYCLE.md) — 制作スレッドの継続・引き継ぎ・自動化接続ルール
 
 ## 参照画像の分類
 - `assets/reference/standard/`: 通常杏胡ちゃん（6枚）
@@ -33,6 +34,9 @@ Git上の参照画像を追加・更新する場合のみ、次の検証済み�
 - [stage-webp-upload.mjs](scripts/stage-webp-upload.mjs)
 
 日々の生成物はGitへ登録しません。
+
+## 制作スレッド運用
+[THREAD_LIFECYCLE](docs/THREAD_LIFECYCLE.md) に従い、同日の5スロットは同一スレッドで完結させます。3日目のSlot 5を最初の移行判断点とし、通常は3〜5日を目安に引き継ぎます。新スレッド作成と既存スケジュールの接続先変更は別作業として扱い、接続先を確認するまで自動で移行したとみなしません。
 
 ## 運用設定
 [schedule/production_plan.json](schedule/production_plan.json) — 06:30 JST、1回5枚、縦長9:16、Standard Ankoが既定。構図履歴は14日分を管理し、出力先はChatGPTスレッドです。

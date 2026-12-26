@@ -121,3 +121,17 @@ Use [EYE_IDENTITY_GUIDE.md](EYE_IDENTITY_GUIDE.md) for the detailed Standard Ank
 ## Hair accent rule — emerald green
 
 For Standard Anko, a restrained emerald-green hair accent is allowed: only a few fine, sparse strands or subtle localized reflections within the dark hair. Dark brown / near-black remains the base hair color, and magenta remains the dominant accent. Emerald must not become a broad dyed section, gradient, or competing primary color. Do not interpret the older reference image as permission to import its other visual elements.
+
+
+## Thread lifecycle and rollover
+
+- The daily five-slot batch must remain in one conversation thread. Never split a batch across threads.
+- Use a rolling thread window of approximately 3–5 production days. Treat 3 days as the first review point, not an automatic hard stop.
+- Recommend a rollover after the fifth slot has completed on the third production day, or earlier if the thread reaches roughly 30–40 substantive turns, repeated context confusion appears, or a lengthy incident/specification discussion has accumulated.
+- Do not roll over in the middle of a daily batch. If a threshold is reached during slots 1–4, finish the current batch and evaluate at slot 5.
+- At the slot-5 checkpoint, report whether rollover is recommended. If recommended, prepare a compact handoff containing: current main HEAD; canonical files read; current batch's five-slot status and actual successful-image count; latest composition-history state; unresolved issues; and the next expected slot.
+- The handoff must distinguish verified facts from assumptions and must not copy full prompts, image payloads, or unnecessary chat history.
+- The user creates or selects the new conversation thread. A task configured for an existing chat remains bound to its saved conversation; creating a new chat does not automatically retarget it. Never claim the automation has moved unless its saved destination has been explicitly changed and verified.
+- Before the first generation in a new thread, re-read latest main and verify the handoff against the repository. The Git repository, not the old chat transcript, is authoritative for character rules and production state.
+- Retargeting the scheduled automation is a separate operational step. Verify the task's saved conversation destination before the next scheduled Slot 1. If retargeting is unavailable, keep the old task unchanged and tell the user that manual reconfiguration is required; do not create duplicate schedules or silently switch to new_chat mode.
+- Keep the previous thread as an archive. Do not delete it or treat its transcript as current operational state.
