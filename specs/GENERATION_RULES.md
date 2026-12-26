@@ -116,3 +116,8 @@
 ## Eye identity reference
 
 Use [EYE_IDENTITY_GUIDE.md](EYE_IDENTITY_GUIDE.md) for the detailed Standard Anko eye motif and its priority ladder. In close and medium-close images, retain the pink/magenta iris, concentric radar-like structure, natural pupil, white catchlights, and the one-large / one-small heart pair beneath the right eye when visible. Angle, expression, and distance may naturally reduce visible HUD detail; do not distort the eye or face to force every micro-detail into view.
+
+
+## Hair accent rule — emerald green
+
+For Standard Anko, a restrained emerald-green hair accent is allowed: only a few fine, sparse strands or subtle localized reflections within the dark hair. Dark brown / near-black remains the base hair color, and magenta remains the dominant accent. Emerald must not become a broad dyed section, gradient, or competing primary color. Do not interpret the older reference image as permission to import its other visual elements.
