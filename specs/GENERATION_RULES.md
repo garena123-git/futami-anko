@@ -111,3 +111,8 @@
 - Preserve successful images from earlier slots if a later slot fails. The daily result is the actual number of valid standalone images, not a forced target of five.
 - Do not write composition metadata at slots 1–4. Slot 5 must re-fetch the latest main and target file SHA before writing, merge concurrent changes safely, and record only the successful images from the current batch.
 - The final batch review and Git metadata update belong to slot 5. If slot 5 fails, report that the final review / metadata update remains incomplete; do not imply it occurred.
+
+
+## Eye identity reference
+
+Use [EYE_IDENTITY_GUIDE.md](EYE_IDENTITY_GUIDE.md) for the detailed Standard Anko eye motif and its priority ladder. In close and medium-close images, retain the pink/magenta iris, concentric radar-like structure, natural pupil, white catchlights, and the one-large / one-small heart pair beneath the right eye when visible. Angle, expression, and distance may naturally reduce visible HUD detail; do not distort the eye or face to force every micro-detail into view.
