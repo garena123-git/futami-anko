@@ -102,6 +102,16 @@
       "sha256": "e6edeb73dd0cb8143f00a64826a4326b68896397086ef3ccb09eef61ddfba1f4",
       "git_blob_sha": "e51b74fed2bc3f8a505a0361ca313e2eb0b19af1",
       "note": "Oversized knitwear portrait"
+    },
+    {
+      "id": "ANKO-MASTER-01",
+      "variant": "standard-master-sheet-draft",
+      "source": "ChatGPT-generated master character sheet v1.0",
+      "path": "assets/reference/anko-master-character-sheet-v1.webp",
+      "bytes": 481174,
+      "sha256": "eae8ce41aa1c7ecaa2304c3e20ecb4e367bd0a82e27f7c76d0c3fdb072c83a08",
+      "git_blob_sha": "d54dbd6036a858fcf7f30a3c0fa4b4512e38a250",
+      "note": "First master-sheet visual draft; text specifications take precedence; not yet approved as final canon."
     }
   ]
 }

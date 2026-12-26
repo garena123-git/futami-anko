@@ -7,7 +7,7 @@
 - Original generated sheet: 1536 × 1024 px; converted to WebP for practical repository storage.
 
 ## Authority and usage
-The image is a visual overview for human and AI reference. If any small text, numeric value, color code, proportion label, accessory detail, or outfit depiction conflicts with the canonical text files, the text files take precedence.
+The image is a visual overview for human and AI reference: [anko-master-character-sheet-v1.webp](anko-master-character-sheet-v1.webp). If any small text, numeric value, color code, proportion label, accessory detail, or outfit depiction conflicts with the canonical text files, the text files take precedence.
 
 Primary specifications:
 - `ANKO_CHARACTER_BIBLE.md`

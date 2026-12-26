@@ -35,3 +35,10 @@ Use only when the user explicitly requests this special costume or a related dar
 - Chibi generation: use Chibi Anko assets only for SD proportions and styling.
 - Reaper cosplay: use the Reaper asset only as a special costume reference.
 - Never mix these classes unless the user explicitly asks for a hybrid.
+
+
+## Master character sheet — Standard Anko v1.0 (draft)
+
+- [Master Character Sheet v1.0](anko-master-character-sheet-v1.webp)
+- Management and authority notes: [MASTER_CHARACTER_SHEET_V1.md](MASTER_CHARACTER_SHEET_V1.md)
+- Status: first visual draft; text specifications remain authoritative.
