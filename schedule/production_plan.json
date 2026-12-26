@@ -11,9 +11,9 @@
   "publish_automatically_to_x": false,
   "requires_quality_review": true,
   "notes": [
-    "A daily batch is split across five independent scheduled conversation turns, all using the same existing ChatGPT thread.",
-    "Each scheduled turn may issue exactly one image-generation request for exactly one standalone image. Never request multiple images in one call.",
-    "Slot 1 reads Git main and the rolling 14-day history, posts the complete five-concept plan log, and generates concept 1 only.",
+    "One enabled automation task runs five times daily in the same existing ChatGPT thread, at 06:30, 07:30, 08:30, 09:30, and 10:30 JST.",
+    "Each scheduled invocation is a separate conversation turn and may issue exactly one image-generation request for exactly one standalone image.",
+    "Slot 1 reads Git main and the rolling 14-day history, posts the five-concept plan log, and generates concept 1 only.",
     "Slots 2–4 read the plan already posted in the same thread and generate only their assigned concept.",
     "Slot 5 generates concept 5, reviews the successful outputs from the batch, and updates composition history using the latest main and latest file SHA.",
     "Every generation prompt must request one standalone image, one continuous scene, and one camera frame; collage, panels, split screens, contact sheets, storyboards, grids, diptychs, triptychs, and multiple scenes are prohibited.",
@@ -33,31 +33,31 @@
   "save_composition_metadata_to_git": true,
   "images_per_generation_call": 1,
   "generation_calls_per_daily_batch": 5,
-  "execution_mode": "five_sequential_existing_chat_turns",
+  "execution_mode": "one_existing_chat_automation_with_five_daily_recurrences",
   "daily_slots": [
     {
       "slot": 1,
       "time": "06:30",
-      "role": "plan_and_generate_concept_1"
+      "role": "post_plan_and_generate_concept_1"
     },
     {
       "slot": 2,
-      "time": "06:40",
+      "time": "07:30",
       "role": "generate_concept_2"
     },
     {
       "slot": 3,
-      "time": "06:50",
+      "time": "08:30",
       "role": "generate_concept_3"
     },
     {
       "slot": 4,
-      "time": "07:00",
+      "time": "09:30",
       "role": "generate_concept_4"
     },
     {
       "slot": 5,
-      "time": "07:10",
+      "time": "10:30",
       "role": "generate_concept_5_then_review_and_record"
     }
   ]
