@@ -82,3 +82,8 @@ Do not bake in heavy blur, strong grain, extreme chromatic aberration, or intens
 
 ## Reference priority
 Use the correctly classified approved image(s) as the primary identity source. Additional user-supplied examples guide mood, photographic framing, and finishing direction; they are not a substitute for classified references and do not set the season for future generations. Text rules are a guide, not a substitute for references.
+
+
+## Eye identity — generation-critical detail
+
+For Standard Anko, use [EYE_IDENTITY_GUIDE.md](EYE_IDENTITY_GUIDE.md) as the detailed eye-design authority. The signature is a vivid pink/magenta iris with a readable concentric radar-like / game-HUD structure, natural pupil, crisp white catchlights, and two heart charms (one large, one small) beneath the right eye when visible. Preserve this motif in close and medium-close images. Simplify tiny ticks and radial details at distance or under occlusion; do not turn the eye into a mechanical lens or a flat glowing target.
