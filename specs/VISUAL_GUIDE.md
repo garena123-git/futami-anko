@@ -87,3 +87,8 @@ Use the correctly classified approved image(s) as the primary identity source. A
 ## Eye identity — generation-critical detail
 
 For Standard Anko, use [EYE_IDENTITY_GUIDE.md](EYE_IDENTITY_GUIDE.md) as the detailed eye-design authority. The signature is a vivid pink/magenta iris with a readable concentric radar-like / game-HUD structure, natural pupil, crisp white catchlights, and two heart charms (one large, one small) beneath the right eye when visible. Preserve this motif in close and medium-close images. Simplify tiny ticks and radial details at distance or under occlusion; do not turn the eye into a mechanical lens or a flat glowing target.
+
+
+## Emerald in hair — limited use
+
+A tiny amount of emerald green may appear in Standard Anko's dark hair as a secondary accent, using only a few thin, sparse strands or localized reflections. Preserve the existing dark hair base and keep magenta as the dominant accent. Avoid broad green panels, full streaks, gradients, or a strong teal cast. This is a narrow color-detail allowance, not a general style reference; do not copy other features from the older image that prompted this addition.
