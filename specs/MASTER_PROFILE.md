@@ -33,3 +33,9 @@ Age, height, body measurements, biography, occupation, or other personal facts a
 
 ## Operating principle
 The character should remain recognizable across stylistic and outfit variation. Preserve the identity anchors before adding novelty. Prefer a believable captured moment over repetitive promotional posing.
+
+
+## Eye identity reference
+- Detailed Standard Anko eye rules: [EYE_IDENTITY_GUIDE.md](EYE_IDENTITY_GUIDE.md).
+- Preserve vivid pink/magenta irises with a readable concentric radar-like HUD motif, natural pupil, and crisp white catchlights.
+- Preserve the pair of one large and one small heart charms beneath the right eye when visible. Fine HUD marks may simplify with angle, expression, distance, or occlusion.
