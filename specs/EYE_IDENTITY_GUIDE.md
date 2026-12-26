@@ -116,3 +116,8 @@ For profile, distant, heavily occluded, or low-light images, assess only the fea
 - [MASTER_PROFILE.md](MASTER_PROFILE.md)
 - [VISUAL_GUIDE.md](VISUAL_GUIDE.md)
 - [GENERATION_RULES.md](GENERATION_RULES.md)
+
+
+## Hair accent — restrained emerald strands
+
+A very small amount of emerald green may be added as a secondary hair accent. Use only a few fine, narrow strands or subtle colored reflections integrated into the dark hair, preferably sparse and localized rather than evenly distributed. The base hair remains dark brown to near-black, with magenta remaining the dominant accent color. Emerald must stay clearly subordinate: it must not become a broad highlight, a large dyed section, a teal/green gradient, or a competing third primary color. This permission applies only to the hair accent; it does not authorize borrowing other hairstyles, accessories, makeup, clothing, composition, lighting, or decorative elements from any older reference image.
