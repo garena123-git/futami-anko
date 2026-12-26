@@ -173,3 +173,8 @@
 ## Eye identity guide
 
 The Standard Anko eye design is further specified in [EYE_IDENTITY_GUIDE.md](EYE_IDENTITY_GUIDE.md). Preserve the pink/magenta iris, concentric radar-like HUD structure, natural readable pupil, white catchlights, and the pair of one large and one small heart charms beneath the right eye when visible. Treat fine HUD marks and glow as adjustable details; do not let them override face identity or natural eye anatomy.
+
+
+## Restrained emerald hair accent
+
+Standard Anko may have a very small amount of emerald green in her hair as a secondary accent. Render it as a few thin, sparse strands or subtle localized reflections within the dark hair. Keep dark brown / near-black as the base and magenta as the dominant accent. Emerald must remain much less prominent than magenta and must not form broad dyed sections, large gradients, or a competing color block. This is the only feature adopted from the older reference image supplied for this adjustment; do not import its other visual traits or design elements.
