@@ -168,3 +168,8 @@
 ---
 
 **運用上の優先順位：** 最新mainの設定文書と参照画像を正本とする。内容が競合した場合、参照画像の分類はReference Index/manifest、生成の実行手順はGENERATION_RULES、ブランド運用はBRAND_GUIDEを優先し、この文書は全体像を把握するための入口として扱う。
+
+
+## Eye identity guide
+
+The Standard Anko eye design is further specified in [EYE_IDENTITY_GUIDE.md](EYE_IDENTITY_GUIDE.md). Preserve the pink/magenta iris, concentric radar-like HUD structure, natural readable pupil, white catchlights, and the pair of one large and one small heart charms beneath the right eye when visible. Treat fine HUD marks and glow as adjustable details; do not let them override face identity or natural eye anatomy.
