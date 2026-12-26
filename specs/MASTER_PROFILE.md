@@ -39,3 +39,8 @@ The character should remain recognizable across stylistic and outfit variation. 
 - Detailed Standard Anko eye rules: [EYE_IDENTITY_GUIDE.md](EYE_IDENTITY_GUIDE.md).
 - Preserve vivid pink/magenta irises with a readable concentric radar-like HUD motif, natural pupil, and crisp white catchlights.
 - Preserve the pair of one large and one small heart charms beneath the right eye when visible. Fine HUD marks may simplify with angle, expression, distance, or occlusion.
+
+
+## Hair color accent update
+
+Allow a restrained emerald-green accent in Standard Anko's hair only: a few fine, sparse strands or subtle localized reflections. The hair base remains dark brown to near-black, and magenta remains the dominant accent. Do not let emerald become a large dyed area, gradient, or competing primary color. No other feature from the older reference image is part of this update.
